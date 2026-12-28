@@ -8,7 +8,8 @@ It is a plain static site, so it runs on GitHub Pages and can be added to an iPh
 | Path | What it is | Who changes it |
 | --- | --- | --- |
 | `index.html` | The whole app | Claude, on request |
-| `data/desk.json` | Market read, readings, themes, catalysts | Claude, on each refresh |
+| `data/desk.json` | Market read, readings, themes, catalysts. The app and the iPhone widget both read it | Claude, on each refresh |
+| `scripts/check-desk.mjs` | Checks `desk.json`; a refresh is only pushed if it passes | Claude |
 | `data/universe.json` | Instruments available in the chart | Claude, when you ask for a new one |
 | `data/prices.json` | Two years of daily history per instrument | The "Update prices" workflow |
 | `scripts/fetch-prices.mjs` | Price fetcher (Yahoo Finance, FRED, Japan MoF) | Claude |
